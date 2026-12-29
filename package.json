@@ -6,17 +6,19 @@
   "scripts": {
     "start": "wrangler dev",
     "deploy": "wrangler deploy",
-    "lint": "eslint . --ext .ts",
+    "lint": "eslint .",
+    "typecheck": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Amod Malviya <amod@rootnet.in>",
   "license": "(MIT OR Apache-2.0)",
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260317.1",
-    "@typescript-eslint/eslint-plugin": "^8.57.1",
-    "@typescript-eslint/parser": "^8.57.1",
-    "eslint": "^10.0.3",
-    "typescript": "^5.9.3",
-    "wrangler": "4.75.0"
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.1.1",
+    "eslint": "^10.17.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "wrangler": "^4.177.0"
   }
 }
